@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+*.egg
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Compiled binaries
+scripts/mail2obsidian-hotkey
+scripts/mail2obsidian.scpt
+
+# Pytest
+.pytest_cache/
+
+# Logs
+*.log
